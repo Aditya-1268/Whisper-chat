@@ -1,2 +1,3 @@
 # Whisper-chat
-An encrypted privates messaging room 
+__________________________________________________
+An encrypted private messaging room 
