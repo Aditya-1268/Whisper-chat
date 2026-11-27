@@ -3,8 +3,8 @@
 **WhisperChat** is a state-of-the-art, end-to-end ephemeral private messaging platform designed for instant, zero-footprint communications. It provides maximum security and privacy by storing messages in a completely temporary memory space and purging them immediately upon session termination.
 
 🚀 **Live Demos:**
-- **Netlify Deploy**: [privatechatbysujal.netlify.app](https://privatechatbysujal.netlify.app/)
-- **GitHub Pages Deploy**: [sujalashish.github.io/Whisper-Chat](https://sujalashish.github.io/Whisper-Chat/)
+- **Netlify Deploy**: [privatechatbyaditya.netlify.app](https://privatechatbysujal.netlify.app/)
+- **GitHub Pages Deploy**: [adityasharma.github.io/Whisper-Chat](https://sujalashish.github.io/Whisper-Chat/)
 
 ---
 
@@ -37,7 +37,7 @@
 
 1. **Clone this repository**:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/whisper-chat.git
+   git clone https://github.com/Aditya-1268/whisper-chat.git
    cd whisper-chat
    ```
 2. **Launch a local server**:
